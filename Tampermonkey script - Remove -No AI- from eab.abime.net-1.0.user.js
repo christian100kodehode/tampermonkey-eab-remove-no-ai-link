@@ -6,9 +6,7 @@
 // @match        https://eab.abime.net/*
 // @icon         https://eab.abime.net/favicon.ico
 // @grant        none
-// ==/UserScript==
 
-// ==/UserScript==
 
 (function() {
     'use strict';
